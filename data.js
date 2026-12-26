@@ -55,6 +55,15 @@ const EVENTS = [
   { d: '2027-02-14', t: 'nl', n: L(`יום האהבה`, `Valentine's Day`) },
   { d: '2027-03-26', t: 'nl', n: L(`יום שישי הטוב`, `Good Friday`) },
   { d: '2027-10-04', t: 'nl', n: L(`יום בעלי החיים (Dierendag)`, `Animal Day (Dierendag)`) },
+  { d: '2027-02-03', t: 'p', n: L(`שיחות הורים בהובלת התלמידים (יסודי)`, `Student-led conferences (Primary)`) },
+  // two single days, not a range: the school page shows the first range as "next break"
+  { d: '2027-07-15', t: 'b', off: true, n: L(`יום צוות – אין לימודים`, `Staff only day – no school`) },
+  { d: '2027-07-16', t: 'b', off: true, n: L(`יום צוות – אין לימודים`, `Staff only day – no school`) },
+  { d: '2027-11-11', t: 'nl', n: L(`סינט מרטן – תהלוכת פנסים`, `Sint Maarten – lantern walk`) },
+  { d: '2027-12-05', t: 'nl', n: L(`סינטרקלאס – ערב המתנות`, `Sinterklaas – gift evening`) },
+  { d: '2027-12-25', e: '2027-12-26', t: 'nl', n: L(`חג המולד (שני ימי חג)`, `Christmas (two days)`) },
+  { d: '2027-12-31', t: 'nl', n: L(`ערב השנה החדשה`, `New Year's Eve`) },
+  { d: '2028-01-01', t: 'nl', n: L(`ראש השנה האזרחית`, `New Year's Day`) },
 ];
 
 // NL-Alert siren test: first Monday of every month at 12:00
